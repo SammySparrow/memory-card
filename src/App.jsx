@@ -24,7 +24,7 @@ function App() {
     if (choicesMade.includes(id)) init();
     else {
       setCurrentScore(currentScore + 1);
-      if (currentScore > bestScore) setBestScore(currentScore);
+      if (currentScore === bestScore) setBestScore(currentScore + 1);
       shuffleCards();
     }
   }
