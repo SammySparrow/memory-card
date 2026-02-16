@@ -28,6 +28,20 @@ function App() {
       shuffleCards();
     }
   }
+
+  return (
+    <main>
+      <div className="score">
+        <span>Current Score: {currentScore}</span>
+        <span>Best Score: {bestScore}</span>
+      </div>
+      <div className="cards">
+        {gameArray.map((cardId) => (
+          <Card key={cardId} id={cardId} onClick={handleChoice} />
+        ))}
+      </div>
+    </main>
+  );
 }
 
 export default App;
