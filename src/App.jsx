@@ -1,5 +1,5 @@
 import { useState } from "react";
-import { newCardIds } from "./LogicAndFetch";
+import { newCardIds, shuffle } from "./LogicAndFetch";
 import "./App.css";
 
 function App() {
@@ -12,6 +12,20 @@ function App() {
     setCurrentScore(0);
     setChoicesMade([]);
     setGameArray(newCardIds);
+  }
+
+  function shuffleCards() {
+    const newArray = shuffle(gameArray);
+    setGameArray(newArray);
+  }
+
+  function handleChoice(id) {
+    if (choicesMade.includes(id)) init();
+    else {
+      setCurrentScore(currentScore + 1);
+      if (currentScore > bestScore) setBestScore(currentScore);
+      shuffleCards();
+    }
   }
 }
 
