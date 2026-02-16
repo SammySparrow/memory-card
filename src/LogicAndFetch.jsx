@@ -29,3 +29,5 @@ async function fetchPokemon(id) {
     return { id: id, name: dataSet.name, sprite: dataSet.sprites.front_shiny };
   return { id: id, name: dataSet.name, sprite: dataSet.sprites.front_default };
 }
+
+export { newCardIds, shuffle, fetchPokemon };
