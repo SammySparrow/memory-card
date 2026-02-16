@@ -16,9 +16,12 @@ export default function Card({ id, onClick }) {
 
   return (
     currentPokemon && (
-      <div onClick={() => onClick(id)}>
+      <div className={currentPokemon.type} onClick={() => onClick(id)}>
         <img src={currentPokemon.sprite} alt={currentPokemon.name} />
-        <span>{currentPokemon.name}</span>
+        <span>
+          {currentPokemon.name.substring(0, 1).toUpperCase() +
+            currentPokemon.name.substring(1)}
+        </span>
       </div>
     )
   );

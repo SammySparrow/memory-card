@@ -26,8 +26,18 @@ async function fetchPokemon(id) {
   const response = await fetch("https://pokeapi.co/api/v2/pokemon/" + id);
   const dataSet = await response.json();
   if (Math.ceil(Math.random() * 4096) === 1)
-    return { id: id, name: dataSet.name, sprite: dataSet.sprites.front_shiny };
-  return { id: id, name: dataSet.name, sprite: dataSet.sprites.front_default };
+    return {
+      id: id,
+      name: dataSet.name,
+      sprite: dataSet.sprites.front_shiny,
+      type: dataSet.types[0].type.name,
+    };
+  return {
+    id: id,
+    name: dataSet.name,
+    sprite: dataSet.sprites.front_default,
+    type: dataSet.types[0].type.name,
+  };
 }
 
 export { newCardIds, shuffle, fetchPokemon };

@@ -42,23 +42,169 @@ main {
   flex-direction: column;
   text-align: center;
   justify-content: center;
-  border: 2px solid grey;
+
   width: 300px;
   height: 350px;
   border-radius: 12px;
   gap: 2rem;
+  font-weight: 600;
 
   img {
     height: 55%;
     object-fit: contain;
     margin-left: 2rem;
     margin-right: 2rem;
-    background-color: #31404e;
     border-radius: 8px;
-    border: 2px solid grey;
   }
 
   span {
     font-size: 1.5rem;
+  }
+}
+
+.normal {
+  background-color: #8a817c;
+  border: 2px solid #35261e;
+  img {
+    background-color: #5f4f46;
+    border: 2px solid #35261e;
+  }
+}
+.fire {
+  background-color: #d16a15;
+  border: 2px solid #524031;
+  img {
+    background-color: #a7632c;
+    border: 2px solid #524031;
+  }
+}
+.water {
+  background-color: #007ea7;
+  border: 2px solid #1b4351;
+  img {
+    background-color: #15627b;
+    border: 2px solid #1b4351;
+  }
+}
+.grass {
+  background-color: #2a7221;
+  border: 2px solid #264821;
+  img {
+    background-color: #85c87d;
+    border: 2px solid #264821;
+  }
+}
+.electric {
+  background-color: #f8ed1d;
+  color: #171717;
+  border: 2px solid #a29e4a;
+  img {
+    background-color: #cdc63b;
+    border: 2px solid #a29e4a;
+  }
+}
+.ice {
+  background-color: #a3d9ff;
+  border: 2px solid #8d9eaa;
+  color: #171717;
+  img {
+    background-color: #abc3d5;
+    border: 2px solid #8d9eaa;
+  }
+}
+.fighting {
+  background-color: #a71d31;
+  border: 2px solid #51292f;
+  img {
+    background-color: #7b2936;
+    border: 2px solid #51292f;
+  }
+}
+.poison {
+  background-color: #631a86;
+  border: 2px solid #4a215d;
+  img {
+    background-color: #bb73dc;
+    border: 2px solid #4a215d;
+  }
+}
+.ground {
+  background-color: #db995a;
+  border: 2px solid #867464;
+  img {
+    background-color: #b18a66;
+    border: 2px solid #867464;
+  }
+}
+.flying {
+  background-color: #79a9d1;
+  border: 2px solid #6e767c;
+  img {
+    background-color: #7c94a7;
+    border: 2px solid #6e767c;
+  }
+}
+.psychic {
+  background-color: #ef4b69;
+  border: 2px solid #9b646e;
+  img {
+    background-color: #c55e71;
+    border: 2px solid #9b646e;
+  }
+}
+.bug {
+  background-color: #789c4e;
+  border: 2px solid #41473b;
+  img {
+    background-color: #5f714b;
+    border: 2px solid #41473b;
+  }
+}
+.rock {
+  background-color: #876951;
+  border: 2px solid #5d5147;
+  img {
+    background-color: #dcccbf;
+    border: 2px solid #5d5147;
+  }
+}
+.ghost {
+  background-color: #27213c;
+  border: 2px solid #514a68;
+  img {
+    background-color: #858192;
+    border: 2px solid #514a68;
+  }
+}
+.dragon {
+  background-color: #5c57ba;
+  border: 2px solid #525165;
+  img {
+    background-color: #5e5b90;
+    border: 2px solid #525165;
+  }
+}
+.dark {
+  background-color: #353238;
+  border: 2px solid #101012;
+  img {
+    background-color: #3c3b42;
+    border: 2px solid #101012;
+  }
+}
+.steel {
+  background-color: #8c9a9e;
+  border: 2px solid #2a4249;
+  img {
+    background-color: #566d74;
+    border: 2px solid #2a4249;
+  }
+}
+.fairy {
+  background-color: #d27777;
+  border: 2px solid #7c6f6f;
+  img {
+    background-color: #a77b7b;
+    border: 2px solid #7c6f6f;
   }
 }
