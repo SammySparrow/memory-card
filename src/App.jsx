@@ -9,10 +9,12 @@ function App() {
   const [gameArray, setGameArray] = useState(newCardIds());
   const [choicesMade, setChoicesMade] = useState([]);
 
+  const cardCount = 12;
+
   function init() {
     setCurrentScore(0);
     setChoicesMade([]);
-    setGameArray(newCardIds);
+    setGameArray(newCardIds());
   }
 
   function shuffleCards() {
@@ -22,9 +24,14 @@ function App() {
 
   function handleChoice(id) {
     if (choicesMade.includes(id)) init();
-    else {
+    else if (currentScore + 1 === cardCount) {
       setCurrentScore(currentScore + 1);
       if (currentScore === bestScore) setBestScore(currentScore + 1);
+      init();
+    } else {
+      setCurrentScore(currentScore + 1);
+      if (currentScore === bestScore) setBestScore(currentScore + 1);
+      setChoicesMade([...choicesMade, id]);
       shuffleCards();
     }
   }

@@ -6,7 +6,6 @@ export default function Card({ id, onClick }) {
 
   useEffect(() => {
     let ignore = false;
-    console.log("check");
     fetchPokemon(id).then((result) => {
       if (!ignore) setCurrentPokemon(result);
     });
@@ -17,7 +16,7 @@ export default function Card({ id, onClick }) {
 
   return (
     currentPokemon && (
-      <div onClick={onClick}>
+      <div onClick={() => onClick(id)}>
         <img src={currentPokemon.sprite} alt={currentPokemon.name} />
         <span>{currentPokemon.name}</span>
       </div>
