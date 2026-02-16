@@ -1,5 +1,6 @@
 import { useState } from "react";
 import { newCardIds, shuffle } from "./LogicAndFetch";
+import Card from "./Card";
 import "./App.css";
 
 function App() {
