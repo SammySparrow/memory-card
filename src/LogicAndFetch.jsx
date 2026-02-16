@@ -1,4 +1,4 @@
-function newCardIds(targetLength = 12, maxCount = 493) {
+function newCardIds(targetLength, maxCount = 493) {
   const newArray = [];
   for (let i = 0; i < targetLength; i++) {
     let idGen = Math.ceil(Math.random() * maxCount);
